@@ -1,0 +1,2825 @@
+{
+ "updated_at": "2026-12-26T13:47:20Z",
+ "items": [
+  {
+   "id": "37ac48078771",
+   "first_seen": "2026-12-25T01:07:37Z",
+   "title": "Philadelphia 76ers @ Los Angeles Lakers",
+   "league": "NBA",
+   "start": "2026-12-25T22:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Philadelphia 76ers +137",
+    "Lakers"
+   ],
+   "peak_margin": 0.10449,
+   "scans": 1,
+   "last_seen": "2026-12-25T01:07:37Z",
+   "last_margin": 0.10449
+  },
+  {
+   "id": "04a21367f3bf",
+   "first_seen": "2026-12-24T07:53:37Z",
+   "title": "Denver Nuggets @ Golden State Warriors",
+   "league": "NBA",
+   "start": "2026-12-26T03:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Denver Nuggets -137",
+    "Warriors"
+   ],
+   "peak_margin": 0.00288,
+   "scans": 1,
+   "last_seen": "2026-12-24T07:53:37Z",
+   "last_margin": 0.00288
+  },
+  {
+   "id": "f05258a20a21",
+   "first_seen": "2026-12-24T07:53:37Z",
+   "title": "Oklahoma City Thunder @ Minnesota Timberwolves",
+   "league": "NBA",
+   "start": "2026-12-26T01:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Thunder",
+    "Minnesota Timberwolves -175"
+   ],
+   "peak_margin": 0.00227,
+   "scans": 1,
+   "last_seen": "2026-12-24T07:53:37Z",
+   "last_margin": 0.00227
+  },
+  {
+   "id": "1e17ca71d819",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Wright State Raiders @ Miami (OH) RedHawks",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Aggies",
+    "Miami (OH) RedHawks -177"
+   ],
+   "peak_margin": 0.40401,
+   "scans": 3,
+   "last_seen": "2026-12-22T21:30:24Z",
+   "last_margin": 0.40401
+  },
+  {
+   "id": "668d276ea5bf",
+   "first_seen": "2026-12-20T23:35:29Z",
+   "title": "Norfolk State Spartans @ Drexel Dragons",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Spartans",
+    "Tritons"
+   ],
+   "peak_margin": 1.04979,
+   "scans": 6,
+   "last_seen": "2026-12-22T21:30:24Z",
+   "last_margin": 0.89038
+  },
+  {
+   "id": "bec6b5766e2b",
+   "first_seen": "2026-12-22T21:30:24Z",
+   "title": "Indiana State Sycamores @ Kansas Jayhawks",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Sycamores",
+    "NO Penn St."
+   ],
+   "peak_margin": 0.85878,
+   "scans": 1,
+   "last_seen": "2026-12-22T21:30:24Z",
+   "last_margin": 0.85878
+  },
+  {
+   "id": "bbb0dbfd2871",
+   "first_seen": "2026-12-21T09:44:44Z",
+   "title": "Southwest Mustangs @ North Texas Mean Green",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES University of the Southwest",
+    "Runnin' Rebels"
+   ],
+   "peak_margin": 0.15331,
+   "scans": 5,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.14062
+  },
+  {
+   "id": "57a03d8d89ae",
+   "first_seen": "2026-12-22T01:53:07Z",
+   "title": "Indiana State Sycamores @ Kansas Jayhawks",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Sycamores",
+    "Hawks"
+   ],
+   "peak_margin": 0.87621,
+   "scans": 3,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.87621
+  },
+  {
+   "id": "c82f818a50a3",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "Texas Southern Tigers @ Rice Owls",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Tigers",
+    "Owls"
+   ],
+   "peak_margin": 0.76406,
+   "scans": 3,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.59389
+  },
+  {
+   "id": "23ae9c909bf2",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Norfolk State Spartans @ Drexel Dragons",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Spartans",
+    "YES UC San Diego"
+   ],
+   "peak_margin": 0.95258,
+   "scans": 2,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.8775
+  },
+  {
+   "id": "9982a79714c1",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Coppin State Eagles @ James Madison Dukes",
+   "league": "NCAAB",
+   "start": "2026-12-22T20:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Eagles",
+    "Pennsylvania Quakers -171"
+   ],
+   "peak_margin": 0.48607,
+   "scans": 2,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.39628
+  },
+  {
+   "id": "7193141ae0f4",
+   "first_seen": "2026-12-20T23:35:29Z",
+   "title": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Tigers",
+    "Knights"
+   ],
+   "peak_margin": 4.0537,
+   "scans": 5,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 4.0537
+  },
+  {
+   "id": "39ff096c6bcb",
+   "first_seen": "2026-12-21T09:44:44Z",
+   "title": "Colgate Raiders @ Clemson Tigers",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Cougars",
+    "Tigers"
+   ],
+   "peak_margin": 0.77647,
+   "scans": 3,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 0.77647
+  },
+  {
+   "id": "cd1c2b7616b6",
+   "first_seen": "2026-12-22T16:12:37Z",
+   "title": "Alabama A&M Bulldogs @ NC State Wolfpack",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Bulldogs",
+    "Tigers"
+   ],
+   "peak_margin": 6.97512,
+   "scans": 1,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 6.97512
+  },
+  {
+   "id": "22de2a1ba2d5",
+   "first_seen": "2026-12-22T16:12:37Z",
+   "title": "UC Riverside Highlanders @ UCLA Bruins",
+   "league": "NCAAB",
+   "start": "2026-12-22T21:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Highlanders",
+    "UCLA Bruins -9400"
+   ],
+   "peak_margin": 3e-05,
+   "scans": 1,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 3e-05
+  },
+  {
+   "id": "c80e80f73bb7",
+   "first_seen": "2026-12-22T16:12:37Z",
+   "title": "North Carolina Central Eagles @ South Carolina Gamecocks",
+   "league": "NCAAB",
+   "start": "2026-12-22T21:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Eagles",
+    "South Carolina Gamecocks -9400"
+   ],
+   "peak_margin": 3e-05,
+   "scans": 1,
+   "last_seen": "2026-12-22T16:12:37Z",
+   "last_margin": 3e-05
+  },
+  {
+   "id": "e90c4f479af9",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "Alabama A&M Bulldogs @ NC State Wolfpack",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO NC St.",
+    "Tigers"
+   ],
+   "peak_margin": 6.96254,
+   "scans": 2,
+   "last_seen": "2026-12-22T08:35:09Z",
+   "last_margin": 6.96254
+  },
+  {
+   "id": "f93fb67b4fc4",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Towson Tigers +412",
+    "Knights"
+   ],
+   "peak_margin": 3.85891,
+   "scans": 1,
+   "last_seen": "2026-12-22T08:35:09Z",
+   "last_margin": 3.85891
+  },
+  {
+   "id": "0af85af41106",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Colgate Raiders @ Clemson Tigers",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO Missouri",
+    "YES Pacific"
+   ],
+   "peak_margin": 0.73005,
+   "scans": 1,
+   "last_seen": "2026-12-22T08:35:09Z",
+   "last_margin": 0.73005
+  },
+  {
+   "id": "7da82ec08ca5",
+   "first_seen": "2026-12-22T08:35:09Z",
+   "title": "Bryant Bulldogs @ George Mason Patriots",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Kalshi",
+    "DraftKings"
+   ],
+   "labels": [
+    "YES Bryant",
+    "George Mason Patriots -2100"
+   ],
+   "peak_margin": 0.00277,
+   "scans": 1,
+   "last_seen": "2026-12-22T08:35:09Z",
+   "last_margin": 0.00277
+  },
+  {
+   "id": "f55fde7160a8",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Colgate Raiders @ Clemson Tigers",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Cougars",
+    "YES Pacific"
+   ],
+   "peak_margin": 0.75927,
+   "scans": 7,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 0.6998
+  },
+  {
+   "id": "ed3cc3313123",
+   "first_seen": "2026-12-21T02:41:40Z",
+   "title": "Wright State Raiders @ Miami (OH) RedHawks",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES UC Davis",
+    "RedHawks"
+   ],
+   "peak_margin": 0.33823,
+   "scans": 2,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 0.33823
+  },
+  {
+   "id": "ac8c8fa99f08",
+   "first_seen": "2026-12-22T01:53:07Z",
+   "title": "Alabama A&M Bulldogs @ NC State Wolfpack",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO NC St.",
+    "YES Jackson St."
+   ],
+   "peak_margin": 5.28453,
+   "scans": 1,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 5.28453
+  },
+  {
+   "id": "8a459155f822",
+   "first_seen": "2026-12-22T01:53:07Z",
+   "title": "Texas Southern Tigers @ Rice Owls",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Tigers",
+    "Temple Owls -108"
+   ],
+   "peak_margin": 0.60326,
+   "scans": 1,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 0.60326
+  },
+  {
+   "id": "9564a1b1c747",
+   "first_seen": "2026-12-22T01:53:07Z",
+   "title": "Coppin State Eagles @ James Madison Dukes",
+   "league": "NCAAB",
+   "start": "2026-12-22T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Eagles",
+    "Quakers"
+   ],
+   "peak_margin": 0.36463,
+   "scans": 1,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 0.36463
+  },
+  {
+   "id": "e72c9d4f78d1",
+   "first_seen": "2026-12-22T01:53:07Z",
+   "title": "Evansville Purple Aces @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-23T02:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Purple Aces",
+    "YES Valparaiso"
+   ],
+   "peak_margin": 0.00069,
+   "scans": 1,
+   "last_seen": "2026-12-22T01:53:07Z",
+   "last_margin": 0.00069
+  },
+  {
+   "id": "c22abf38492f",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Indiana State Sycamores @ Kansas Jayhawks",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Sycamores",
+    "YES Saint Joseph's"
+   ],
+   "peak_margin": 0.89396,
+   "scans": 8,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 0.85878
+  },
+  {
+   "id": "6b8342edceeb",
+   "first_seen": "2026-12-20T00:35:17Z",
+   "title": "Tarleton State Texans @ Stetson Hatters",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Texans",
+    "Panthers"
+   ],
+   "peak_margin": 0.91206,
+   "scans": 5,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 0.84171
+  },
+  {
+   "id": "129abc9dd502",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO UCF",
+    "Knights"
+   ],
+   "peak_margin": 3.97941,
+   "scans": 1,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 3.97941
+  },
+  {
+   "id": "f3601505ff79",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "SE Louisiana Lions @ Northwestern State Demons",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Lions",
+    "NO Southeastern Louisiana"
+   ],
+   "peak_margin": 0.51674,
+   "scans": 1,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 0.51674
+  },
+  {
+   "id": "3c92d6364eb0",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "Coppin State Eagles @ James Madison Dukes",
+   "league": "NCAAB",
+   "start": "2026-12-22T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Eagles",
+    "NO American"
+   ],
+   "peak_margin": 0.35529,
+   "scans": 1,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 0.35529
+  },
+  {
+   "id": "32e2d6f62598",
+   "first_seen": "2026-12-21T19:30:47Z",
+   "title": "Wright State Raiders @ Miami (OH) RedHawks",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Aggies",
+    "RedHawks"
+   ],
+   "peak_margin": 0.30478,
+   "scans": 1,
+   "last_seen": "2026-12-21T19:30:47Z",
+   "last_margin": 0.30478
+  },
+  {
+   "id": "117a10d47f01",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Alabama A&M Bulldogs @ NC State Wolfpack",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Alabama A&M",
+    "YES Jackson St."
+   ],
+   "peak_margin": 7.54752,
+   "scans": 7,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 7.54752
+  },
+  {
+   "id": "2616946b0bbf",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "Coppin State Eagles @ James Madison Dukes",
+   "league": "NCAAB",
+   "start": "2026-12-22T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Coppin St.",
+    "NO American"
+   ],
+   "peak_margin": 0.35354,
+   "scans": 3,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.35354
+  },
+  {
+   "id": "4e6744a202ac",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Texas Southern Tigers @ Rice Owls",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Texas Southern",
+    "Owls"
+   ],
+   "peak_margin": 0.73121,
+   "scans": 4,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.72954
+  },
+  {
+   "id": "6352a9ba7e69",
+   "first_seen": "2026-12-21T02:41:40Z",
+   "title": "Tarleton State Texans @ Stetson Hatters",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Tarleton State Texans -119",
+    "Panthers"
+   ],
+   "peak_margin": 0.80546,
+   "scans": 2,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.80546
+  },
+  {
+   "id": "78874d89cb4a",
+   "first_seen": "2026-12-20T23:35:29Z",
+   "title": "LSU New Orleans Privateers @ Incarnate Word Cardinals",
+   "league": "NCAAB",
+   "start": "2026-12-21T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Privateers",
+    "Cardinals"
+   ],
+   "peak_margin": 0.04726,
+   "scans": 2,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.04726
+  },
+  {
+   "id": "f78e69cc91a4",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "IU Columbus Crimson Pride @ Bellarmine Knights",
+   "league": "NCAAB",
+   "start": "2026-12-21T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES IU Columbus",
+    "YES Bucknell"
+   ],
+   "peak_margin": 2.65206,
+   "scans": 6,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 2.17354
+  },
+  {
+   "id": "df1a8a7b50f5",
+   "first_seen": "2026-12-21T09:44:44Z",
+   "title": "SE Louisiana Lions @ Northwestern State Demons",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Lions",
+    "Demons"
+   ],
+   "peak_margin": 0.60078,
+   "scans": 1,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.60078
+  },
+  {
+   "id": "2c4b294f012f",
+   "first_seen": "2026-12-21T09:44:44Z",
+   "title": "Wright State Raiders @ Miami (OH) RedHawks",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Aggies",
+    "NO Wright St."
+   ],
+   "peak_margin": 0.29698,
+   "scans": 1,
+   "last_seen": "2026-12-21T09:44:44Z",
+   "last_margin": 0.29698
+  },
+  {
+   "id": "2fd6e686c61f",
+   "first_seen": "2026-12-20T11:12:24Z",
+   "title": "Southwest Mustangs @ North Texas Mean Green",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES University of the Southwest",
+    "YES UNLV"
+   ],
+   "peak_margin": 0.1375,
+   "scans": 5,
+   "last_seen": "2026-12-21T02:41:40Z",
+   "last_margin": 0.12535
+  },
+  {
+   "id": "6895e430f1ba",
+   "first_seen": "2026-12-19T14:31:55Z",
+   "title": "IU Columbus Crimson Pride @ Bellarmine Knights",
+   "league": "NCAAB",
+   "start": "2026-12-21T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES IU Columbus",
+    "Bison"
+   ],
+   "peak_margin": 2.56744,
+   "scans": 6,
+   "last_seen": "2026-12-21T02:41:40Z",
+   "last_margin": 2.21556
+  },
+  {
+   "id": "8e6219000da7",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "LSU New Orleans Privateers @ Incarnate Word Cardinals",
+   "league": "NCAAB",
+   "start": "2026-12-21T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Privateers",
+    "YES Lamar"
+   ],
+   "peak_margin": 0.05284,
+   "scans": 3,
+   "last_seen": "2026-12-21T02:41:40Z",
+   "last_margin": 0.05284
+  },
+  {
+   "id": "40dc80f66751",
+   "first_seen": "2026-12-21T02:41:40Z",
+   "title": "SE Louisiana Lions @ Northwestern State Demons",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Kalshi",
+    "DraftKings"
+   ],
+   "labels": [
+    "YES Lindenwood",
+    "Northwestern State Demons -138"
+   ],
+   "peak_margin": 0.60637,
+   "scans": 1,
+   "last_seen": "2026-12-21T02:41:40Z",
+   "last_margin": 0.60637
+  },
+  {
+   "id": "bf95040f8bad",
+   "first_seen": "2026-12-21T02:41:40Z",
+   "title": "Utah State Aggies @ George Washington Revolutionaries",
+   "league": "NCAAB",
+   "start": "2026-12-21T23:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Utah State Aggies -395",
+    "Revolutionaries"
+   ],
+   "peak_margin": 0.00434,
+   "scans": 1,
+   "last_seen": "2026-12-21T02:41:40Z",
+   "last_margin": 0.00434
+  },
+  {
+   "id": "bb9a2fb97385",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Wright State Raiders @ Miami (OH) RedHawks",
+   "league": "NCAAB",
+   "start": "2026-12-23T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES UC Davis",
+    "YES Miami (OH)"
+   ],
+   "peak_margin": 0.32741,
+   "scans": 5,
+   "last_seen": "2026-12-20T23:35:29Z",
+   "last_margin": 0.26173
+  },
+  {
+   "id": "e16f35e1ed8a",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "Texas Southern Tigers @ Rice Owls",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Texas Southern",
+    "YES Temple"
+   ],
+   "peak_margin": 0.71637,
+   "scans": 3,
+   "last_seen": "2026-12-20T23:35:29Z",
+   "last_margin": 0.68576
+  },
+  {
+   "id": "a656f8f47b95",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "SE Louisiana Lions @ Northwestern State Demons",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Lindenwood",
+    "Demons"
+   ],
+   "peak_margin": 0.52574,
+   "scans": 3,
+   "last_seen": "2026-12-20T23:35:29Z",
+   "last_margin": 0.52574
+  },
+  {
+   "id": "cf5b6bf5c217",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Coppin State Eagles @ James Madison Dukes",
+   "league": "NCAAB",
+   "start": "2026-12-22T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Coppin St.",
+    "YES Penn"
+   ],
+   "peak_margin": 0.35354,
+   "scans": 4,
+   "last_seen": "2026-12-20T23:35:29Z",
+   "last_margin": 0.31874
+  },
+  {
+   "id": "b96a92e95eea",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Towson Tigers @ UCF Knights",
+   "league": "NCAAB",
+   "start": "2026-12-22T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Towson",
+    "Knights"
+   ],
+   "peak_margin": 3.97941,
+   "scans": 4,
+   "last_seen": "2026-12-20T20:07:18Z",
+   "last_margin": 3.97941
+  },
+  {
+   "id": "e3ac701b663c",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Norfolk State Spartans @ Drexel Dragons",
+   "league": "NCAAB",
+   "start": "2026-12-22T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Norfolk St.",
+    "YES UC San Diego"
+   ],
+   "peak_margin": 0.82841,
+   "scans": 4,
+   "last_seen": "2026-12-20T20:07:18Z",
+   "last_margin": 0.79457
+  },
+  {
+   "id": "747f37c6ceed",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "Idaho State Bengals @ North Dakota State Bison",
+   "league": "NCAAB",
+   "start": "2026-12-20T19:00:00Z",
+   "pair": "book-book",
+   "venues": [
+    "DraftKings",
+    "DraftKings"
+   ],
+   "labels": [
+    "Idaho State Bengals +270",
+    "North Dakota Fighting Hawks +488"
+   ],
+   "peak_margin": 1.27098,
+   "scans": 1,
+   "last_seen": "2026-12-20T16:11:44Z",
+   "last_margin": 1.27098
+  },
+  {
+   "id": "4e946bc7ae12",
+   "first_seen": "2026-12-20T16:11:44Z",
+   "title": "Jackson State Tigers @ Saint Louis Billikens",
+   "league": "NCAAB",
+   "start": "2026-12-20T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Tigers",
+    "Fighting Illini"
+   ],
+   "peak_margin": 0.02837,
+   "scans": 1,
+   "last_seen": "2026-12-20T16:11:44Z",
+   "last_margin": 0.02837
+  },
+  {
+   "id": "719bd3240365",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "SE Louisiana Lions @ Northwestern State Demons",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Lindenwood",
+    "YES Northwestern St."
+   ],
+   "peak_margin": 0.44643,
+   "scans": 7,
+   "last_seen": "2026-12-20T11:12:24Z",
+   "last_margin": 0.44643
+  },
+  {
+   "id": "1b1887c502cb",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Idaho State Bengals @ North Dakota State Bison",
+   "league": "NCAAB",
+   "start": "2026-12-20T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Bengals",
+    "Fighting Hawks"
+   ],
+   "peak_margin": 1.29132,
+   "scans": 2,
+   "last_seen": "2026-12-20T11:12:24Z",
+   "last_margin": 1.29132
+  },
+  {
+   "id": "3b9818e832e9",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Jackson State Tigers @ Saint Louis Billikens",
+   "league": "NCAAB",
+   "start": "2026-12-20T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Jackson St.",
+    "Fighting Illini"
+   ],
+   "peak_margin": 0.02816,
+   "scans": 2,
+   "last_seen": "2026-12-20T11:12:24Z",
+   "last_margin": 0.02816
+  },
+  {
+   "id": "29828ec3e97e",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Tarleton State Texans @ Stetson Hatters",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Tarleton St.",
+    "Panthers"
+   ],
+   "peak_margin": 0.76093,
+   "scans": 5,
+   "last_seen": "2026-12-20T11:12:24Z",
+   "last_margin": 0.76093
+  },
+  {
+   "id": "dd5de8da1333",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Tarleton State Texans @ Stetson Hatters",
+   "league": "NCAAB",
+   "start": "2026-12-22T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO Stetson",
+    "Panthers"
+   ],
+   "peak_margin": 0.70142,
+   "scans": 1,
+   "last_seen": "2026-12-20T05:40:49Z",
+   "last_margin": 0.70142
+  },
+  {
+   "id": "5eb3005e4c8d",
+   "first_seen": "2026-12-20T05:40:49Z",
+   "title": "Southwest Mustangs @ North Texas Mean Green",
+   "league": "NCAAB",
+   "start": "2026-12-22T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES University of the Southwest",
+    "NO Cal Poly"
+   ],
+   "peak_margin": 0.09052,
+   "scans": 1,
+   "last_seen": "2026-12-20T05:40:49Z",
+   "last_margin": 0.09052
+  },
+  {
+   "id": "f2c462ef6e94",
+   "first_seen": "2026-12-18T08:18:00Z",
+   "title": "Jackson State Tigers @ Saint Louis Billikens",
+   "league": "NCAAB",
+   "start": "2026-12-20T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Jackson St.",
+    "YES Illinois"
+   ],
+   "peak_margin": 0.03733,
+   "scans": 7,
+   "last_seen": "2026-12-20T00:35:17Z",
+   "last_margin": 0.03733
+  },
+  {
+   "id": "5e8aec32aff5",
+   "first_seen": "2026-12-20T00:35:17Z",
+   "title": "Idaho State Bengals @ North Dakota State Bison",
+   "league": "NCAAB",
+   "start": "2026-12-20T19:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Bengals",
+    "North Dakota Fighting Hawks +503"
+   ],
+   "peak_margin": 1.2437,
+   "scans": 1,
+   "last_seen": "2026-12-20T00:35:17Z",
+   "last_margin": 1.2437
+  },
+  {
+   "id": "e4f47946c8da",
+   "first_seen": "2026-12-18T23:25:12Z",
+   "title": "Idaho State Bengals @ North Dakota State Bison",
+   "league": "NCAAB",
+   "start": "2026-12-20T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Bengals",
+    "YES North Dakota"
+   ],
+   "peak_margin": 1.22715,
+   "scans": 6,
+   "last_seen": "2026-12-19T21:55:43Z",
+   "last_margin": 1.22715
+  },
+  {
+   "id": "262a20277aa9",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Jackson State Tigers @ Saint Louis Billikens",
+   "league": "NCAAB",
+   "start": "2026-12-20T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Jackson St.",
+    "NO Missouri"
+   ],
+   "peak_margin": 0.03733,
+   "scans": 3,
+   "last_seen": "2026-12-19T21:55:43Z",
+   "last_margin": 0.03733
+  },
+  {
+   "id": "fbe8ed533eae",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Texas Southern Tigers @ Texas State Bobcats",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Tigers",
+    "Bearcats"
+   ],
+   "peak_margin": 0.28147,
+   "scans": 9,
+   "last_seen": "2026-12-19T18:52:14Z",
+   "last_margin": 0.2491
+  },
+  {
+   "id": "f6baef05f41d",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Eastern Illinois Panthers @ Northern Illinois Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-19T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Panthers",
+    "Huskies"
+   ],
+   "peak_margin": 0.1708,
+   "scans": 6,
+   "last_seen": "2026-12-19T18:52:14Z",
+   "last_margin": 0.1708
+  },
+  {
+   "id": "b77af3c4e469",
+   "first_seen": "2026-12-19T18:52:14Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Owls",
+    "West Florida Argonauts +210"
+   ],
+   "peak_margin": 0.88473,
+   "scans": 1,
+   "last_seen": "2026-12-19T18:52:14Z",
+   "last_margin": 0.88473
+  },
+  {
+   "id": "28424c9edb4f",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Kalshi"
+   ],
+   "labels": [
+    "Seton Hall Pirates +123",
+    "NO Hampton"
+   ],
+   "peak_margin": 0.83768,
+   "scans": 2,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 0.83768
+  },
+  {
+   "id": "56a12e819e99",
+   "first_seen": "2026-12-18T08:18:00Z",
+   "title": "Kansas Jayhawks @ Ohio State Buckeyes",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Central Arkansas",
+    "Eagles"
+   ],
+   "peak_margin": 0.67006,
+   "scans": 5,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 0.67006
+  },
+  {
+   "id": "d840a33ad5ef",
+   "first_seen": "2026-12-18T15:13:36Z",
+   "title": "Eastern Illinois Panthers @ Northern Illinois Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-19T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Panthers",
+    "YES Houston Christian"
+   ],
+   "peak_margin": 0.16554,
+   "scans": 3,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 0.16554
+  },
+  {
+   "id": "a1164d802d2f",
+   "first_seen": "2026-12-19T14:31:55Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Hornets",
+    "Bulldogs"
+   ],
+   "peak_margin": 1.40964,
+   "scans": 1,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 1.40964
+  },
+  {
+   "id": "68a66ea612e9",
+   "first_seen": "2026-12-19T14:31:55Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO South Florida",
+    "Argonauts"
+   ],
+   "peak_margin": 0.77889,
+   "scans": 1,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 0.77889
+  },
+  {
+   "id": "c8e0119755f9",
+   "first_seen": "2026-12-19T14:31:55Z",
+   "title": "Murray State Racers @ Indiana State Sycamores",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Longwood",
+    "YES Indiana St."
+   ],
+   "peak_margin": 0.03956,
+   "scans": 1,
+   "last_seen": "2026-12-19T14:31:55Z",
+   "last_margin": 0.03956
+  },
+  {
+   "id": "7ae89a54619c",
+   "first_seen": "2026-12-18T02:03:59Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Owls",
+    "Argonauts"
+   ],
+   "peak_margin": 0.78923,
+   "scans": 5,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.78923
+  },
+  {
+   "id": "167cd4d90b6c",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Kalshi"
+   ],
+   "labels": [
+    "Sacramento State Hornets +216",
+    "YES Alabama A&M"
+   ],
+   "peak_margin": 1.36543,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 1.36543
+  },
+  {
+   "id": "b7bb9e7e0b6e",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Kansas Jayhawks @ Ohio State Buckeyes",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO Oral Roberts",
+    "Eagles"
+   ],
+   "peak_margin": 0.69825,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.69825
+  },
+  {
+   "id": "d9c9b0bdfa67",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Texas Southern Tigers @ Texas State Bobcats",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Tigers",
+    "Cincinnati Bearcats -331"
+   ],
+   "peak_margin": 0.25088,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.25088
+  },
+  {
+   "id": "124f7d52ddc0",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Eastern Illinois Panthers @ Northern Illinois Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-19T20:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Panthers",
+    "Houston Christian Huskies -328"
+   ],
+   "peak_margin": 0.1483,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.1483
+  },
+  {
+   "id": "5c9a8e543fb7",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "Murray State Racers @ Indiana State Sycamores",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Lancers",
+    "Sycamores"
+   ],
+   "peak_margin": 0.03203,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.03203
+  },
+  {
+   "id": "b224cc2f236b",
+   "first_seen": "2026-12-19T08:28:21Z",
+   "title": "North Carolina Tar Heels @ Kentucky Wildcats",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Tar Heels",
+    "Kentucky Wildcats -107"
+   ],
+   "peak_margin": 0.00064,
+   "scans": 1,
+   "last_seen": "2026-12-19T08:28:21Z",
+   "last_margin": 0.00064
+  },
+  {
+   "id": "d980cf87714c",
+   "first_seen": "2026-12-18T19:49:30Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Hornets",
+    "NO Tennessee St."
+   ],
+   "peak_margin": 1.66249,
+   "scans": 3,
+   "last_seen": "2026-12-19T02:29:15Z",
+   "last_margin": 1.52507
+  },
+  {
+   "id": "893e7a596a75",
+   "first_seen": "2026-12-18T23:25:12Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Owls",
+    "YES West Florida"
+   ],
+   "peak_margin": 0.65428,
+   "scans": 2,
+   "last_seen": "2026-12-19T02:29:15Z",
+   "last_margin": 0.57543
+  },
+  {
+   "id": "88bdf018628c",
+   "first_seen": "2026-12-18T19:49:30Z",
+   "title": "Murray State Racers @ Indiana State Sycamores",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Lancers",
+    "YES Indiana St."
+   ],
+   "peak_margin": 0.01046,
+   "scans": 2,
+   "last_seen": "2026-12-19T02:29:15Z",
+   "last_margin": 0.01046
+  },
+  {
+   "id": "d7469f64893c",
+   "first_seen": "2026-12-19T02:29:15Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO Georgetown",
+    "YES Maryland-Eastern Shore"
+   ],
+   "peak_margin": 0.77302,
+   "scans": 1,
+   "last_seen": "2026-12-19T02:29:15Z",
+   "last_margin": 0.77302
+  },
+  {
+   "id": "34d2259b787d",
+   "first_seen": "2026-12-19T02:29:15Z",
+   "title": "Lindenwood Lions @ Kansas City Roos",
+   "league": "NCAAB",
+   "start": "2026-12-19T20:00:00Z",
+   "pair": "book-book",
+   "venues": [
+    "DraftKings",
+    "DraftKings"
+   ],
+   "labels": [
+    "North Alabama Lions +231",
+    "Kansas City Roos -230"
+   ],
+   "peak_margin": 0.00092,
+   "scans": 1,
+   "last_seen": "2026-12-19T02:29:15Z",
+   "last_margin": 0.00092
+  },
+  {
+   "id": "d9dd2d97e764",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Kansas Jayhawks @ Ohio State Buckeyes",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Central Arkansas",
+    "YES Coppin St."
+   ],
+   "peak_margin": 0.5896,
+   "scans": 6,
+   "last_seen": "2026-12-18T23:25:12Z",
+   "last_margin": 0.5896
+  },
+  {
+   "id": "c12a391fe7f4",
+   "first_seen": "2026-12-17T19:22:32Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Panthers",
+    "Tigers"
+   ],
+   "peak_margin": 0.24798,
+   "scans": 2,
+   "last_seen": "2026-12-18T23:25:12Z",
+   "last_margin": 0.24798
+  },
+  {
+   "id": "f8a88b393452",
+   "first_seen": "2026-12-18T23:25:12Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO Valparaiso",
+    "NO Charleston"
+   ],
+   "peak_margin": 2.62537,
+   "scans": 1,
+   "last_seen": "2026-12-18T23:25:12Z",
+   "last_margin": 2.62537
+  },
+  {
+   "id": "c8a63792d262",
+   "first_seen": "2026-12-18T23:25:12Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Seton Hall Pirates +123",
+    "Hawks"
+   ],
+   "peak_margin": 0.74304,
+   "scans": 1,
+   "last_seen": "2026-12-18T23:25:12Z",
+   "last_margin": 0.74304
+  },
+  {
+   "id": "1c6c6bea8195",
+   "first_seen": "2026-12-18T08:18:00Z",
+   "title": "Idaho State Bengals @ North Dakota State Bison",
+   "league": "NCAAB",
+   "start": "2026-12-20T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Idaho St.",
+    "YES North Dakota"
+   ],
+   "peak_margin": 1.1105,
+   "scans": 3,
+   "last_seen": "2026-12-18T19:49:30Z",
+   "last_margin": 1.1105
+  },
+  {
+   "id": "a464bcc70548",
+   "first_seen": "2026-12-18T15:13:36Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Kalshi",
+    "DraftKings"
+   ],
+   "labels": [
+    "NO Valparaiso",
+    "Northern Colorado Bears +586"
+   ],
+   "peak_margin": 2.6608,
+   "scans": 2,
+   "last_seen": "2026-12-18T19:49:30Z",
+   "last_margin": 2.6608
+  },
+  {
+   "id": "a179b7f85f34",
+   "first_seen": "2026-12-18T15:13:36Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO Georgetown",
+    "Hawks"
+   ],
+   "peak_margin": 0.77831,
+   "scans": 2,
+   "last_seen": "2026-12-18T19:49:30Z",
+   "last_margin": 0.63207
+  },
+  {
+   "id": "8aa7d9021739",
+   "first_seen": "2026-12-18T19:49:30Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Panthers",
+    "YES LSU"
+   ],
+   "peak_margin": 0.24217,
+   "scans": 1,
+   "last_seen": "2026-12-18T19:49:30Z",
+   "last_margin": 0.24217
+  },
+  {
+   "id": "fa1a931a4a31",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Hornets",
+    "YES Alabama A&M"
+   ],
+   "peak_margin": 1.39923,
+   "scans": 4,
+   "last_seen": "2026-12-18T15:13:36Z",
+   "last_margin": 1.39923
+  },
+  {
+   "id": "5da72569a5f8",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Panthers",
+    "NO High Point"
+   ],
+   "peak_margin": 0.24217,
+   "scans": 2,
+   "last_seen": "2026-12-18T15:13:36Z",
+   "last_margin": 0.24217
+  },
+  {
+   "id": "296659ea7ea1",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Georgia St.",
+    "Tigers"
+   ],
+   "peak_margin": 0.20298,
+   "scans": 3,
+   "last_seen": "2026-12-18T08:18:00Z",
+   "last_margin": 0.20298
+  },
+  {
+   "id": "77d4a19daece",
+   "first_seen": "2026-12-17T19:22:32Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Pirates",
+    "YES Maryland-Eastern Shore"
+   ],
+   "peak_margin": 0.72644,
+   "scans": 3,
+   "last_seen": "2026-12-18T08:18:00Z",
+   "last_margin": 0.72644
+  },
+  {
+   "id": "ba7f97ded84c",
+   "first_seen": "2026-12-18T08:18:00Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "SIU Edwardsville Cougars +650",
+    "Bears"
+   ],
+   "peak_margin": 2.71763,
+   "scans": 1,
+   "last_seen": "2026-12-18T08:18:00Z",
+   "last_margin": 2.71763
+  },
+  {
+   "id": "1a32b67e945d",
+   "first_seen": "2026-12-18T08:18:00Z",
+   "title": "Binghamton Bearcats @ Niagara Purple Eagles",
+   "league": "NCAAB",
+   "start": "2026-12-18T23:30:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Kalshi"
+   ],
+   "labels": [
+    "Binghamton Bearcats +104",
+    "NO Binghamton"
+   ],
+   "peak_margin": 0.01249,
+   "scans": 1,
+   "last_seen": "2026-12-18T08:18:00Z",
+   "last_margin": 0.01249
+  },
+  {
+   "id": "d43a8bb41ff8",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Cougars",
+    "Bears"
+   ],
+   "peak_margin": 2.55019,
+   "scans": 3,
+   "last_seen": "2026-12-18T02:03:59Z",
+   "last_margin": 2.55019
+  },
+  {
+   "id": "8a5b53fb968b",
+   "first_seen": "2026-12-17T19:22:32Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO Valparaiso",
+    "Bears"
+   ],
+   "peak_margin": 2.52191,
+   "scans": 2,
+   "last_seen": "2026-12-17T22:58:09Z",
+   "last_margin": 2.52191
+  },
+  {
+   "id": "ba54a29398a4",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Seton Hall",
+    "YES Maryland-Eastern Shore"
+   ],
+   "peak_margin": 0.71181,
+   "scans": 1,
+   "last_seen": "2026-12-17T22:58:09Z",
+   "last_margin": 0.71181
+  },
+  {
+   "id": "444d62fba7b3",
+   "first_seen": "2026-12-17T22:58:09Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Kennesaw St.",
+    "Argonauts"
+   ],
+   "peak_margin": 0.55277,
+   "scans": 1,
+   "last_seen": "2026-12-17T22:58:09Z",
+   "last_margin": 0.55277
+  },
+  {
+   "id": "e44deef76ff9",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Kennesaw State Owls @ South Florida Bulls",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Kennesaw St.",
+    "YES West Florida"
+   ],
+   "peak_margin": 0.51758,
+   "scans": 3,
+   "last_seen": "2026-12-17T19:22:32Z",
+   "last_margin": 0.51758
+  },
+  {
+   "id": "4012c9a8cf8a",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Eastern Illinois Panthers @ Northern Illinois Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-19T20:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Eastern Illinois",
+    "YES Houston Christian"
+   ],
+   "peak_margin": 0.12294,
+   "scans": 3,
+   "last_seen": "2026-12-17T19:22:32Z",
+   "last_margin": 0.12294
+  },
+  {
+   "id": "9d252275ab6d",
+   "first_seen": "2026-12-17T14:38:33Z",
+   "title": "Texas Southern Tigers @ Texas State Bobcats",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Texas Southern",
+    "YES Cincinnati"
+   ],
+   "peak_margin": 0.25922,
+   "scans": 2,
+   "last_seen": "2026-12-17T19:22:32Z",
+   "last_margin": 0.25922
+  },
+  {
+   "id": "6bc98541b58f",
+   "first_seen": "2026-12-17T19:22:32Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO Fresno St.",
+    "YES Alabama A&M"
+   ],
+   "peak_margin": 1.43479,
+   "scans": 1,
+   "last_seen": "2026-12-17T19:22:32Z",
+   "last_margin": 1.43479
+  },
+  {
+   "id": "c11ed2be3be6",
+   "first_seen": "2026-12-17T14:38:33Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Sacramento St.",
+    "YES Alabama A&M"
+   ],
+   "peak_margin": 1.3753,
+   "scans": 1,
+   "last_seen": "2026-12-17T14:38:33Z",
+   "last_margin": 1.3753
+  },
+  {
+   "id": "9f00dfb345b5",
+   "first_seen": "2026-12-17T14:38:33Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Seton Hall",
+    "Hawks"
+   ],
+   "peak_margin": 0.68838,
+   "scans": 1,
+   "last_seen": "2026-12-17T14:38:33Z",
+   "last_margin": 0.68838
+  },
+  {
+   "id": "29b1def4687b",
+   "first_seen": "2026-12-17T14:38:33Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO Pittsburgh",
+    "NO High Point"
+   ],
+   "peak_margin": 0.17259,
+   "scans": 1,
+   "last_seen": "2026-12-17T14:38:33Z",
+   "last_margin": 0.17259
+  },
+  {
+   "id": "329de2b63dea",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Tennessee Tech Golden Eagles @ The Citadel Bulldogs",
+   "league": "NCAAB",
+   "start": "2026-12-19T18:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Sacramento St.",
+    "NO Tennessee St."
+   ],
+   "peak_margin": 1.43645,
+   "scans": 1,
+   "last_seen": "2026-12-17T07:38:18Z",
+   "last_margin": 1.43645
+  },
+  {
+   "id": "8c4cc7514529",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Seton Hall Pirates @ Georgetown Hoyas",
+   "league": "NCAAB",
+   "start": "2026-12-19T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Seton Hall",
+    "NO Hampton"
+   ],
+   "peak_margin": 0.80838,
+   "scans": 1,
+   "last_seen": "2026-12-17T07:38:18Z",
+   "last_margin": 0.80838
+  },
+  {
+   "id": "776d2aa80421",
+   "first_seen": "2026-12-17T07:38:18Z",
+   "title": "Texas Southern Tigers @ Texas State Bobcats",
+   "league": "NCAAB",
+   "start": "2026-12-19T19:30:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Texas Southern",
+    "Bearcats"
+   ],
+   "peak_margin": 0.26503,
+   "scans": 1,
+   "last_seen": "2026-12-17T07:38:18Z",
+   "last_margin": 0.26503
+  },
+  {
+   "id": "bac289ef5078",
+   "first_seen": "2026-12-16T19:55:35Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES SIU Edwardsville",
+    "Bears"
+   ],
+   "peak_margin": 2.07083,
+   "scans": 2,
+   "last_seen": "2026-12-17T01:20:11Z",
+   "last_margin": 2.07083
+  },
+  {
+   "id": "6744eec671ed",
+   "first_seen": "2026-12-17T01:20:11Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO Pittsburgh",
+    "Tigers"
+   ],
+   "peak_margin": 0.17423,
+   "scans": 1,
+   "last_seen": "2026-12-17T01:20:11Z",
+   "last_margin": 0.17423
+  },
+  {
+   "id": "a66417dbeaae",
+   "first_seen": "2026-12-15T02:50:27Z",
+   "title": "Alcorn State Braves @ Miami Hurricanes",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Braves",
+    "RedHawks"
+   ],
+   "peak_margin": 0.77647,
+   "scans": 4,
+   "last_seen": "2026-12-16T19:55:35Z",
+   "last_margin": 0.77647
+  },
+  {
+   "id": "1052378d25ff",
+   "first_seen": "2026-12-16T10:06:50Z",
+   "title": "Georgia State Panthers @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Georgia St.",
+    "YES LSU"
+   ],
+   "peak_margin": 0.19657,
+   "scans": 2,
+   "last_seen": "2026-12-16T19:55:35Z",
+   "last_margin": 0.19657
+  },
+  {
+   "id": "72547572368a",
+   "first_seen": "2026-12-16T19:55:35Z",
+   "title": "UNC Asheville Bulldogs @ Queens University Royals",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "UNC Asheville Bulldogs +354",
+    "Trojans"
+   ],
+   "peak_margin": 0.55676,
+   "scans": 1,
+   "last_seen": "2026-12-16T19:55:35Z",
+   "last_margin": 0.55676
+  },
+  {
+   "id": "180dd1180942",
+   "first_seen": "2026-12-16T19:55:35Z",
+   "title": "Alabama State Hornets @ West Florida Argonauts",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "DraftKings",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Alabama State Hornets +156",
+    "Bulls"
+   ],
+   "peak_margin": 0.53846,
+   "scans": 1,
+   "last_seen": "2026-12-16T19:55:35Z",
+   "last_margin": 0.53846
+  },
+  {
+   "id": "4b2bf24d19f3",
+   "first_seen": "2026-12-15T02:50:27Z",
+   "title": "UNC Asheville Bulldogs @ Queens University Royals",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Bulldogs",
+    "Trojans"
+   ],
+   "peak_margin": 0.51389,
+   "scans": 3,
+   "last_seen": "2026-12-16T10:06:50Z",
+   "last_margin": 0.51389
+  },
+  {
+   "id": "e96c30feab19",
+   "first_seen": "2026-12-16T10:06:50Z",
+   "title": "SIU Edwardsville Cougars @ Valparaiso Beacons",
+   "league": "NCAAB",
+   "start": "2026-12-19T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES SIU Edwardsville",
+    "YES Northern Colorado"
+   ],
+   "peak_margin": 1.70138,
+   "scans": 1,
+   "last_seen": "2026-12-16T10:06:50Z",
+   "last_margin": 1.70138
+  },
+  {
+   "id": "e23f4306d31b",
+   "first_seen": "2026-12-16T10:06:50Z",
+   "title": "Alabama State Hornets @ West Florida Argonauts",
+   "league": "NCAAB",
+   "start": "2026-12-16T23:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Alabama St.",
+    "Bulls"
+   ],
+   "peak_margin": 0.50111,
+   "scans": 1,
+   "last_seen": "2026-12-16T10:06:50Z",
+   "last_margin": 0.50111
+  },
+  {
+   "id": "62984fe80139",
+   "first_seen": "2026-12-16T10:06:50Z",
+   "title": "Reinhardt Eagles @ Jacksonville State Gamecocks",
+   "league": "NCAAB",
+   "start": "2026-12-16T17:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Kalshi",
+    "DraftKings"
+   ],
+   "labels": [
+    "YES Reinhardt",
+    "Oklahoma State Cowboys -7000"
+   ],
+   "peak_margin": 0.0034,
+   "scans": 1,
+   "last_seen": "2026-12-16T10:06:50Z",
+   "last_margin": 0.0034
+  },
+  {
+   "id": "b8cc2111ac73",
+   "first_seen": "2026-12-13T16:29:22Z",
+   "title": "Campbell Fighting Camels @ Duke Blue Devils",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Fighting Camels",
+    "Blue Devils"
+   ],
+   "peak_margin": 46.64173,
+   "scans": 4,
+   "last_seen": "2026-12-15T22:45:34Z",
+   "last_margin": 46.64173
+  },
+  {
+   "id": "a8c14c8cedb3",
+   "first_seen": "2026-12-15T22:45:34Z",
+   "title": "Westminster (MO) Blue Jays @ Lindenwood Lions",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Kalshi",
+    "DraftKings"
+   ],
+   "labels": [
+    "NO New Mexico",
+    "East Texas A&M Lions +610"
+   ],
+   "peak_margin": 4.78429,
+   "scans": 1,
+   "last_seen": "2026-12-15T22:45:34Z",
+   "last_margin": 4.78429
+  },
+  {
+   "id": "4d51c6358121",
+   "first_seen": "2026-12-15T22:45:34Z",
+   "title": "Drexel Dragons @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Dragons",
+    "Panthers"
+   ],
+   "peak_margin": 1.42066,
+   "scans": 1,
+   "last_seen": "2026-12-15T22:45:34Z",
+   "last_margin": 1.42066
+  },
+  {
+   "id": "e0c2c5d4041e",
+   "first_seen": "2026-12-15T22:45:34Z",
+   "title": "Alabama State Hornets @ West Florida Argonauts",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "NO West Florida",
+    "NO Alabama"
+   ],
+   "peak_margin": 0.5897,
+   "scans": 1,
+   "last_seen": "2026-12-15T22:45:34Z",
+   "last_margin": 0.5897
+  },
+  {
+   "id": "e0078dd16932",
+   "first_seen": "2026-12-15T22:45:34Z",
+   "title": "Delaware State Hornets @ UConn Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Hornets",
+    "Duquesne Dukes -369"
+   ],
+   "peak_margin": 0.25427,
+   "scans": 1,
+   "last_seen": "2026-12-15T22:45:34Z",
+   "last_margin": 0.25427
+  },
+  {
+   "id": "8dc48a221414",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "Reinhardt Eagles @ Jacksonville State Gamecocks",
+   "league": "NCAAB",
+   "start": "2026-12-16T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Reinhardt",
+    "YES Oklahoma St."
+   ],
+   "peak_margin": 0.008,
+   "scans": 2,
+   "last_seen": "2026-12-15T02:50:27Z",
+   "last_margin": 0.008
+  },
+  {
+   "id": "55cec7306670",
+   "first_seen": "2026-12-13T16:29:22Z",
+   "title": "Delaware State Hornets @ UConn Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Hornets",
+    "YES Duquesne"
+   ],
+   "peak_margin": 0.29262,
+   "scans": 2,
+   "last_seen": "2026-12-15T02:50:27Z",
+   "last_margin": 0.29262
+  },
+  {
+   "id": "5477cff1b55d",
+   "first_seen": "2026-12-15T02:50:27Z",
+   "title": "Westminster (MO) Blue Jays @ Lindenwood Lions",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Bears",
+    "YES East Texas A&M"
+   ],
+   "peak_margin": 4.90416,
+   "scans": 1,
+   "last_seen": "2026-12-15T02:50:27Z",
+   "last_margin": 4.90416
+  },
+  {
+   "id": "0d8474e7a6d5",
+   "first_seen": "2026-12-15T02:50:27Z",
+   "title": "Drexel Dragons @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-book",
+   "venues": [
+    "Polymarket US",
+    "DraftKings"
+   ],
+   "labels": [
+    "Dragons",
+    "Milwaukee Panthers +152"
+   ],
+   "peak_margin": 1.33492,
+   "scans": 1,
+   "last_seen": "2026-12-15T02:50:27Z",
+   "last_margin": 1.33492
+  },
+  {
+   "id": "0141005de87d",
+   "first_seen": "2026-12-15T02:50:27Z",
+   "title": "Alabama State Hornets @ West Florida Argonauts",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "NO West Florida",
+    "Bulls"
+   ],
+   "peak_margin": 0.50101,
+   "scans": 1,
+   "last_seen": "2026-12-15T02:50:27Z",
+   "last_margin": 0.50101
+  },
+  {
+   "id": "23972feacbd5",
+   "first_seen": "2026-12-13T16:29:22Z",
+   "title": "Westminster (MO) Blue Jays @ Lindenwood Lions",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES Mercer",
+    "NO Central Arkansas"
+   ],
+   "peak_margin": 5.26468,
+   "scans": 2,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 4.87378
+  },
+  {
+   "id": "7a2da9771e5b",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "Drexel Dragons @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Drexel",
+    "Panthers"
+   ],
+   "peak_margin": 0.93698,
+   "scans": 1,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 0.93698
+  },
+  {
+   "id": "642157b702c6",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "Alcorn State Braves @ Miami Hurricanes",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Braves",
+    "YES Miami (OH)"
+   ],
+   "peak_margin": 0.56949,
+   "scans": 1,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 0.56949
+  },
+  {
+   "id": "9a41939e219f",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "Alabama State Hornets @ West Florida Argonauts",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Hornets",
+    "YES South Florida"
+   ],
+   "peak_margin": 0.41621,
+   "scans": 1,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 0.41621
+  },
+  {
+   "id": "4b1f69bb0c7e",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "UNC Asheville Bulldogs @ Queens University Royals",
+   "league": "NCAAB",
+   "start": "2026-12-17T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Kalshi"
+   ],
+   "labels": [
+    "YES UNC Asheville",
+    "YES Troy"
+   ],
+   "peak_margin": 0.39066,
+   "scans": 1,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 0.39066
+  },
+  {
+   "id": "42733a6515ed",
+   "first_seen": "2026-12-14T06:42:12Z",
+   "title": "Delaware State Hornets @ UConn Huskies",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Hornets",
+    "Dukes"
+   ],
+   "peak_margin": 0.28268,
+   "scans": 1,
+   "last_seen": "2026-12-14T06:42:12Z",
+   "last_margin": 0.28268
+  },
+  {
+   "id": "ed39d3a8e326",
+   "first_seen": "2026-12-13T16:29:22Z",
+   "title": "Alcorn State Braves @ Florida Gulf Coast Eagles",
+   "league": "NCAAB",
+   "start": "2026-12-13T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Polymarket US"
+   ],
+   "labels": [
+    "Braves",
+    "Eagles"
+   ],
+   "peak_margin": 18.07851,
+   "scans": 1,
+   "last_seen": "2026-12-13T16:29:22Z",
+   "last_margin": 18.07851
+  },
+  {
+   "id": "18dbfda4e2b0",
+   "first_seen": "2026-12-13T16:29:22Z",
+   "title": "Drexel Dragons @ Pittsburgh Panthers",
+   "league": "NCAAB",
+   "start": "2026-12-16T00:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Polymarket US",
+    "Kalshi"
+   ],
+   "labels": [
+    "Dragons",
+    "YES Milwaukee"
+   ],
+   "peak_margin": 0.81733,
+   "scans": 1,
+   "last_seen": "2026-12-13T16:29:22Z",
+   "last_margin": 0.81733
+  },
+  {
+   "id": "734400ff748f",
+   "first_seen": "2026-12-11T20:34:38Z",
+   "title": "Alcorn State Braves @ Florida Gulf Coast Eagles",
+   "league": "NCAAB",
+   "start": "2026-12-13T17:00:00Z",
+   "pair": "pm-pm",
+   "venues": [
+    "Kalshi",
+    "Polymarket US"
+   ],
+   "labels": [
+    "YES Alcorn St.",
+    "Eagles"
+   ],
+   "peak_margin": 14.66907,
+   "scans": 3,
+   "last_seen": "2026-12-13T02:24:06Z",
+   "last_margin": 14.66907
+  }
+ ]
+}
